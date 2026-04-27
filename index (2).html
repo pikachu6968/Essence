@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Essence - Perfume Shop</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- font awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- google fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Lato:wght@300;400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- top bar -->
+    <div class="top-bar">
+        <p><i class="fa-solid fa-truck-fast"></i> Free shipping on orders over $50</p>
+        <p><i class="fa-solid fa-phone"></i> +8801234567890</p>
+    </div>
+
+    <!-- header / navbar -->
+    <header>
+        <div class="logo">
+            <i class="fa-solid fa-spray-can-sparkles"></i>
+            <span>Essence</span>
+        </div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#products">Shop</a>
+            <a href="#categories">Categories</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="header-icons">
+            <a href="#" title="Search"><i class="fa-solid fa-magnifying-glass"></i></a>
+            <a href="#" title="Wishlist"><i class="fa-regular fa-heart"></i></a>
+            <a href="#cart" title="Cart">
+                <i class="fa-solid fa-bag-shopping"></i>
+                <span class="cart-count">3</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- hero section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="hero-tag">New Collection 2026</p>
+            <h1>Find Your <br> Signature Scent</h1>
+            <p class="hero-sub">Explore our handpicked collection of luxury and everyday perfumes from around the world.
+            </p>
+            <div class="hero-btns">
+                <a href="#products" class="btn-primary">Shop Now</a>
+                <a href="#about" class="btn-outline">Our Story</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="hero-image">
+    <img src="images/you.jpg" alt="Perfume Banner" class="hero-img">
+</div>
+               
+            </div>
+        </div>
+    </section>
+
+    <!-- trust badges -->
+    <div class="trust-bar">
+        <div class="trust-item">
+            <i class="fa-solid fa-award"></i>
+            <div>
+                <strong>100% Authentic</strong>
+                <p>Genuine branded products</p>
+            </div>
+        </div>
+        <div class="trust-item">
+            <i class="fa-solid fa-rotate-left"></i>
+            <div>
+                <strong>Easy Returns</strong>
+                <p>30-day return policy</p>
+            </div>
+        </div>
+        <div class="trust-item">
+            <i class="fa-solid fa-lock"></i>
+            <div>
+                <strong>Secure Payment</strong>
+                <p>Safe & encrypted checkout</p>
+            </div>
+        </div>
+        <div class="trust-item">
+            <i class="fa-solid fa-headset"></i>
+            <div>
+                <strong>24/7 Support</strong>
+                <p>Always here to help</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- categories -->
+    <section class="categories" id="categories">
+        <div class="section-title">
+            <h2>Shop by Category</h2>
+            <p>Browse perfumes by type and find what suits you best</p>
+        </div>
+        <div class="category-grid">
+            <div class="category-card">
+                <div class="category-image">
+    <img src="images/her.jpg" alt="For Her Perfume">
+</div>
+                <h3>For Her</h3>
+                <a href="#products">View All &rarr;</a>
+            </div>
+            <div class="category-card">
+                <div class="category-image">
+    <img src="images/him.jpg" alt="For Him Perfume">
+</div>
+                <h3>For Him</h3>
+                <a href="#products">View All &rarr;</a>
+            </div>
+
+            <div class="category-card">
+               <div class="category-image">
+    <img src="images/gift.jpg" alt="Gift Set Perfume">
+</div>
+                <h3>Gift Sets</h3>
+                <a href="#products">View All &rarr;</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- featured / best sellers -->
+    <section class="products" id="products">
+        <div class="section-title">
+            <h2>Best Sellers</h2>
+            <p>Our most loved fragrances this season</p>
+        </div>
+
+        <div class="filter-bar">
+            <button class="filter-btn active">All</button>
+            <button class="filter-btn">For Her</button>
+            <button class="filter-btn">For Him</button>
+
+            <button class="filter-btn">Gift Sets</button>
+        </div>
+
+        <div class="product-grid">
+
+            <!-- product card 1 -->
+            <div class="product-card">
+                <div class="badge">Best Seller</div>
+               <div class="product-img">
+    <img src="images/chanel.jpg" alt="Chanel Perfume">
+</div>
+                <div class="product-info">
+                    <span class="brand">Chanel</span>
+                    <h4>Blu de Chanel</h4>
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-regular fa-star"></i>
+                        <span>(128)</span>
+                    </div>
+                    <div class="price-row">
+                        <span class="price">$375.00</span>
+                        <span class="old-price">$382.00</span>
+                    </div>
+                    <button class="add-to-cart"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- product card 2 -->
+            <div class="product-card">
+                <div class="badge new">New</div>
+                <div class="product-img">
+    <img src="images/dior.jpg" alt="Dior Perfume">
+</div>
+                <div class="product-info">
+                    <span class="brand">Dior</span>
+                    <h4>Dior Sauvage </h4>
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <span>(241)</span>
+                    </div>
+                    <div class="price-row">
+                        <span class="price">$310.00</span>
+                         <span class="old-price">$339.00</span>
+                    </div>
+                    <button class="add-to-cart"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- product card 3 -->
+            <div class="product-card">
+                <div class="product-img">
+    <img src="images/versace.jpg" alt="Versace Perfume">
+</div>
+                <div class="product-info">
+                    <span class="brand">Versace</span>
+                    <h4>Versace Eros</h4>
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-regular fa-star-half-stroke"></i>
+                        <span>(89)</span>
+                    </div>
+                    <div class="price-row">
+                        <span class="price">$275.00</span>
+                        <span class="old-price">$289.00</span>
+                    </div>
+                    <button class="add-to-cart"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- product card 4 -->
+            <div class="product-card">
+                <div class="badge sale">Sale</div>
+              <div class="product-img">
+    <img src="images/prada.jpg" alt="Prada Perfume">
+</div>
+                <div class="product-info">
+                    <span class="brand">Prada</span>
+                    <h4>Prada Milano</h4>
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <span>(305)</span>
+                    </div>
+                    <div class="price-row">
+                        <span class="price">$140.00</span>
+                        <span class="old-price">$175.00</span>
+                    </div>
+                    <button class="add-to-cart"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- product card 5 -->
+            <div class="product-card">
+                <div class="product-img">
+    <img src="images/valentino.jpg" alt="Valentino Perfume">
+</div>
+                <div class="product-info">
+                    <span class="brand">Valentino Perfume</span>
+                    <h4>Valentino</h4>
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-regular fa-star"></i>
+                        <span>(74)</span>
+                    </div>
+                    <div class="price-row">
+                        <span class="price">$188.00</span>
+                        <span class="old-price">$190.00</span>
+                    </div>
+                    <button class="add-to-cart"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- product card 6 -->
+            <div class="product-card">
+                <div class="badge new">New</div>
+                <div class="product-img">
+    <img src="images/zara.jpg" alt="Zara Perfume">
+</div>
+                <div class="product-info">
+                    <span class="brand">Zara</span>
+                    <h4>Zara seoul</h4>
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <span>(192)</span>
+                    </div>
+                    <div class="price-row">
+                        <span class="price">$105.00</span>
+                        <span class="old-price">$130.00</span>
+                    </div>
+                    <button class="add-to-cart"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- product card 7 -->
+            <div class="product-card">
+               <div class="product-img">
+    <img src="images/gentelman.jpg" alt="Gentleman Perfume">
+</div>
+                <div class="product-info">
+                    <span class="brand">Gentleman Perfume</span>
+                    <h4>Gentleman Givenchy</h4>
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-regular fa-star"></i>
+                        <span>(210)</span>
+                    </div>
+                    <div class="price-row">
+                        <span class="price">$255.00</span>
+                        <span class="old-price">$265.00</span>
+                    </div>
+                    <button class="add-to-cart"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- product card 8 -->
+            <div class="product-card">
+                <div class="badge sale">Sale</div>
+                <div class="product-img">
+    <img src="images/coco.jpg" alt="Coco Perfume">
+</div>
+                <div class="product-info">
+                    <span class="brand">CHANEL</span>
+                    <h4>Coco Nior</h4>
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <span>(438)</span>
+                    </div>
+                    <div class="price-row">
+                        <span class="price">$180.00</span>
+                        <span class="old-price">$200.00</span>
+                    </div>
+                    <button class="add-to-cart"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="center-btn">
+            <a href="#" class="btn-primary">View All Products</a>
+        </div>
+    </section>
+
+    <!-- promo banner -->
+    <section class="promo-banner">
+        <div class="promo-text">
+            <p class="promo-tag">Limited Time Offer</p>
+            <h2>Get 20% Off Your First Order</h2>
+            <p>Sign up with your email and grab the discount code instantly.</p>
+            <form class="promo-form">
+                <input type="email" placeholder="Enter your email address">
+                <button type="submit">Get Discount</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- about section -->
+    <section class="about" id="about">
+        <div class="about-img">
+           <div class="about-img">
+    <img src="images/our.jpg" alt="About Essence" class="about-img-real">
+</div>
+        </div>
+        <div class="about-text">
+            <p class="section-tag">Our Story</p>
+            <h2>Passion for Fragrance Since 2010</h2>
+            <p>Essence was started by a group of perfume lovers who believed that finding the right scent should be
+                simple, affordable, and enjoyable. We work directly with trusted distributors to bring you authentic
+                products at fair prices.</p>
+            <p>Whether you are looking for an everyday scent or a special occasion fragrance, our curated collection has
+                something for everyone.</p>
+            <ul class="about-list">
+                <li><i class="fa-solid fa-check"></i> Over 500+ fragrances in stock</li>
+                <li><i class="fa-solid fa-check"></i> Sourced from authorized distributors</li>
+                <li><i class="fa-solid fa-check"></i> Trusted by 10,000+ customers</li>
+                <li><i class="fa-solid fa-check"></i> Ships to 30+ countries</li>
+            </ul>
+            <a href="#contact" class="btn-primary">Get in Touch</a>
+        </div>
+    </section>
+
+    <!-- testimonials -->
+    <section class="testimonials">
+        <div class="section-title">
+            <h2>What Our Customers Say</h2>
+            <p>Real reviews from real people</p>
+        </div>
+        <div class="testimonial-grid">
+            <div class="testimonial-card">
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <p>"I ordered Sauvage and it arrived the next day. Packaging was great, smells exactly as expected. Will
+                    order again!"</p>
+                <div class="reviewer">
+                    <div class="reviewer-avatar"><i class="fa-solid fa-user"></i></div>
+                    <div>
+                        <strong>James R.</strong>
+                        <span>Verified Buyer</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <p>"Amazing selection and fair prices. Got the Chanel Coco Mademoiselle as a gift for my wife and she
+                    absolutely loved it."</p>
+                <div class="reviewer">
+                    <div class="reviewer-avatar"><i class="fa-solid fa-user"></i></div>
+                    <div>
+                        <strong>Sarah M.</strong>
+                        <span>Verified Buyer</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                </div>
+                <p>"Good service overall. Delivery took 3 days which was a bit longer but the product was authentic and
+                    well packaged."</p>
+                <div class="reviewer">
+                    <div class="reviewer-avatar"><i class="fa-solid fa-user"></i></div>
+                    <div>
+                        <strong>Daniel K.</strong>
+                        <span>Verified Buyer</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- contact section -->
+    <section class="contact" id="contact">
+        <div class="section-title">
+            <h2>Contact Us</h2>
+            <p>Have a question? We would love to hear from you</p>
+        </div>
+        <div class="contact-wrapper">
+            <div class="contact-info">
+                <h3>Get in Touch</h3>
+                <div class="info-item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span>Chittagong, Bangladesh</span>
+                </div>
+                <div class="info-item">
+                    <i class="fa-solid fa-phone"></i>
+                    <span>+8801234567890</span>
+                </div>
+                <div class="info-item">
+                    <i class="fa-solid fa-envelope"></i>
+                    <span>[EMAIL_ADDRESS]</span>
+                </div>
+                <div class="info-item">
+                    <i class="fa-solid fa-clock"></i>
+                    <span>Mon - Fri: 9:00 AM - 6:00 PM</span>
+                </div>
+                <div class="social-links">
+                    <a href="#" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" title="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" title="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+                </div>
+            </div>
+            <form class="contact-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="fname">First Name</label>
+                        <input type="text" id="fname" placeholder="John">
+                    </div>
+                    <div class="form-group">
+                        <label for="lname">Last Name</label>
+                        <input type="text" id="lname" placeholder="Doe">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" placeholder="john@example.com">
+                </div>
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" placeholder="Order inquiry...">
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" rows="5" placeholder="Write your message here..."></textarea>
+                </div>
+                <button type="submit" class="btn-primary">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+            </form>
+        </div>
+    </section>
+
+    <!-- footer -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <div class="logo">
+                    <i class="fa-solid fa-spray-can-sparkles"></i>
+                    <span>Essence</span>
+                </div>
+                <p>Your destination for authentic luxury and everyday fragrances. We deliver joy in every bottle.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#products">Shop</a></li>
+                    <li><a href="#categories">Categories</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Customer Service</h4>
+                <ul>
+                    <li><a href="#">FAQs</a></li>
+                    <li><a href="#">Shipping Policy</a></li>
+                    <li><a href="#">Return Policy</a></li>
+                    <li><a href="#">Track My Order</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>We Accept</h4>
+                <div class="payment-icons">
+                    <i class="fa-brands fa-cc-visa"></i>
+                    <i class="fa-brands fa-cc-mastercard"></i>
+                    <i class="fa-brands fa-cc-paypal"></i>
+                    <i class="fa-brands fa-cc-stripe"></i>
+                </div>
+                <h4 style="margin-top: 20px;">Follow Us</h4>
+                <div class="social-links">
+                    <a href="#" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" title="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" title="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Essence Perfume Shop. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // filter buttons 
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', function () {
+                filterBtns.forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+            });
+        });
+
+        // cart count 
+        const cartCount = document.querySelector('.cart-count');
+        const addBtns = document.querySelectorAll('.add-to-cart');
+        let count = 3;
+        addBtns.forEach(btn => {
+            btn.addEventListener('click', function () {
+                count++;
+                cartCount.textContent = count;
+                this.textContent = 'Added!';
+                this.style.background = '#28a745';
+                const self = this;
+                setTimeout(() => {
+                    self.innerHTML = '<i class="fa-solid fa-cart-plus"></i> Add to Cart';
+                    self.style.background = '';
+                }, 1500);
+            });
+        });
+    </script>
+
+</body>
+
+</html>
